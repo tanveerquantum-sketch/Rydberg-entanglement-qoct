@@ -1,0 +1,10 @@
+# Python dependencies for the QuTiP demo notebook.
+# Tested with the versions pinned below; earlier versions within the
+# listed major ranges should also work.
+
+numpy>=1.21
+scipy>=1.7
+qutip>=4.7
+matplotlib>=3.5
+jupyter>=1.0
+notebook>=6.4

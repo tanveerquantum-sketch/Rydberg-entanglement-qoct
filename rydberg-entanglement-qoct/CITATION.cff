@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: >-
+  If you use this code in academic work, please cite the
+  accompanying preprint listed below.
+title: "Rydberg Entanglement via Quantum Optimal Control"
+abstract: >-
+  Public numerical demonstrations accompanying the preprint on
+  constrained quantum optimal control for Bell-state preparation in
+  Rydberg-blockaded Rb-87 atoms. The repository contains MATLAB
+  scripts for forward dynamics in the effective three-level ladder
+  and a Python/QuTiP notebook that reimplements the forward physics
+  in an open-source stack and cross-validates the two
+  implementations.
+type: software
+authors:
+  - family-names: Ahmad
+    given-names: Tanveer
+    email: tanveerahmad@qq.com
+    affiliation: "Department of Physics, Central South University, Changsha, China"
+keywords:
+  - quantum optimal control
+  - Rydberg blockade
+  - Bell-state preparation
+  - D-MORPH
+  - ultrafast quantum optics
+  - QuTiP
+license: MIT
+repository-code: "https://github.com/tanveerahmad/rydberg-entanglement-qoct"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Ahmad
+      given-names: Tanveer
+      affiliation: "Central South University, Changsha, China"
+  title: >-
+    Optimal and robust generation of entanglement between two
+    Rydberg atoms via constrained ultrafast quantum control
+  year: 2026
+  journal: "arXiv preprint"
+  identifiers:
+    - type: other
+      value: "arXiv:2604.12361"
+      description: "arXiv identifier"
+  url: "https://arxiv.org/abs/2604.12361"
